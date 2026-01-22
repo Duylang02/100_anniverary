@@ -260,12 +260,12 @@
         initBloom: function() {
             var bloom = this.opt.bloom || {};
             var cache = [],
-                num = bloom.num || 270, 
+                num = bloom.num || 250, 
                 width = bloom.width || this.width,
                 height = bloom.height || this.height,
                 figure = this.seed.heart.figure;
             var r = 240, x, y;
-            for (var i = 0; i < num*2; i++) {
+            for (var i = 0; i < num; i++) {
                 cache.push(this.createBloom(width, height, r, figure));
             }
             this.blooms = [];
